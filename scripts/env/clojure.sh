@@ -26,7 +26,7 @@ function gen_src_file_content {
 }
 
 function run_assert {
-  clj -M:test -n advent.$YEAR.test-day$DAY
+  clojure -M:test -n advent.$YEAR.test-day$DAY
 }
 
 function lint {
@@ -34,5 +34,5 @@ function lint {
 }
 
 function start_repl {
-  clj -M:repl
+  clojure -M:repl
 }
