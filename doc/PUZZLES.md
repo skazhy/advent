@@ -12,9 +12,11 @@
 - [2016 puzzles](#2016)
 - [2015 puzzles](#2015)
 
-Total completion rate in past years: 52% (258 / 500 stars). Solutions marked as _slow_ complete both parts in more than 10 seconds.
+Total completion rate in past years: 49% (258 / 524 stars). Solutions marked as _slow_ complete both parts in more than 10 seconds.
 
 ## 2025
+
+Completion: 42% (10 / 24 stars)
 
 | Day | Puzzle | Solutions | Completion |
 | --- | --- | --- | --- |
