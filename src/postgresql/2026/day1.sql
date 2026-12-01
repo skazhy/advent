@@ -1,8 +1,11 @@
-CREATE TABLE IF NOT EXISTS aoc2026_01 (
+-- Advent of Code 2026, day 1: Dusty Shed
+-- https://adventofcode.com/2026/day/1
+
+CREATE TABLE IF NOT EXISTS aoc2026_1 (
   box_id integer NOT NULL
 );
 
-\copy aoc2026_01 FROM './resources/2026/day1.txt';
+\copy aoc2026_1 FROM './resources/2026/day1.txt';
 
 
 -- There is no `create aggregate if not exists`

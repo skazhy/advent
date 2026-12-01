@@ -1,0 +1,12 @@
+-- Advent of Code $YEAR, day $DAY: $TITLE
+-- $PUZZLE_URL
+
+CREATE TABLE IF NOT EXISTS aoc$YEAR"_"$DAY (
+  field text NOT NULL
+);
+
+\copy aoc$YEAR"_"$DAY FROM './$INPUT_FILE';
+
+SELECT * FROM aoc$YEAR"_"$DAY LIMIT 1;
+
+;;; vim: set ft=sql :
