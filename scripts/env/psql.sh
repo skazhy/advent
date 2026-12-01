@@ -5,6 +5,8 @@
 source "./scripts/utils.sh"
 
 function setup {
+  PG_USER="postgres"
+  PG_HOST="localhost"
   mkdir -p src/postgresql/$YEAR
   SRC_FILE="src/postgresql/$YEAR/day$DAY.sql"
 }
@@ -17,7 +19,7 @@ function run_assert {
   # -A -> --no-align
   # -t -> --tuples-only
   # -q -> --quiet
-  assert $(PGOPTIONS='--client-min-messages=warning' psql -d postgres -A -t -q -v ON_ERROR_STOP=1 -f $SRC_FILE)
+  assert $(PGOPTIONS='--client-min-messages=warning' psql -h $PG_HOST -d $PG_USER -A -t -q -v ON_ERROR_STOP=1 -f $SRC_FILE)
 }
 
 # TODO:
@@ -25,5 +27,5 @@ function run_assert {
 # }
 
 function run_puzzle {
-  psql -d postgres -v ON_ERROR_STOP=1 -f $SRC_FILE
+  psql -h $PG_HOST -d $PG_USER -v ON_ERROR_STOP=1 -f $SRC_FILE
 }
