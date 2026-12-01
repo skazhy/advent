@@ -17,14 +17,14 @@ END $$;
 
 SELECT product(box_id) FROM (
   SELECT box_id, count(*) c
-  FROM aoc2026_01
+  FROM aoc2026_1
   GROUP BY box_id
   ORDER BY c DESC
   LIMIT 3);
 
 SELECT product(box_id) FROM (
   SELECT box_id, count(*) c
-  FROM aoc2026_01
+  FROM aoc2026_1
   GROUP BY box_id
   ORDER BY c ASC 
   LIMIT 3);
