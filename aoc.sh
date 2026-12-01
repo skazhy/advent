@@ -39,6 +39,10 @@ do
       source ./scripts/env/rust.sh
       shift
       ;;
+    psql)
+      source ./scripts/env/psql.sh
+      shift
+      ;;
     clj)
       source ./scripts/env/clojure.sh
       shift

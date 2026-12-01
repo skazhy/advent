@@ -6,6 +6,7 @@ from collections import defaultdict
 languages = {
     "advent": "Clojure",
     "haskell": "Haskell",
+    "postgresql": "PostgreSQL",
     "python": "Python",
     "idris": "Idris",
     "scheme": "Scheme",

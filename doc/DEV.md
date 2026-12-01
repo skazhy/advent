@@ -28,6 +28,10 @@ Puzzles are self-contained files that are run interactively with `runghc`.
 - Use [GHCup](https://www.haskell.org/ghcup/) to install Haskell itself
 - [hlint](https://github.com/ndmitchell/hlint) is used for linting puzzle source code - it can be installed with `brew`
 
+### PostgreSQL
+
+Pretty vanilla setup - puzzles are self-contained and being run via `psql`. Maybe this will be extended to a fancier setup someday.
+
 ### Python
 
 Same as Haskell - puzzles are self contained scripts.

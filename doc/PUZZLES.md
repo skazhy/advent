@@ -19,7 +19,7 @@ Total completion rate in past years: 51% (268 / 524 stars). Solutions marked as 
 
 | Day | Puzzle | Solutions | Completion |
 | --- | --- | --- | --- |
-| 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [Haskell](../src/haskell/2026/Day1.hs) | ☆☆ |
+| 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [Haskell](../src/haskell/2026/Day1.hs), [PostgreSQL](../src/postgresql/2026/day1.sql) | ☆☆ |
 
 ## 2025
 
