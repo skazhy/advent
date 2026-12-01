@@ -14,8 +14,10 @@ function gen_src_file_content {
 }
 
 function run_assert {
-  # TODO: assertion mechanism for such puzzles.
-  psql -d postgres -t -v ON_ERROR_STOP=1 -f $SRC_FILE
+  # -A -> --no-align
+  # -t -> --tuples-only
+  # -q -> --quiet
+  assert $(PGOPTIONS='--client-min-messages=warning' psql -d postgres -A -t -q -v ON_ERROR_STOP=1 -f $SRC_FILE)
 }
 
 # TODO:
@@ -23,5 +25,5 @@ function run_assert {
 # }
 
 function run_puzzle {
-  psql -d postgres -t -v ON_ERROR_STOP=1 -f $SRC_FILE
+  psql -d postgres -v ON_ERROR_STOP=1 -f $SRC_FILE
 }
