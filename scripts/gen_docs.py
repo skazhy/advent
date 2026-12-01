@@ -93,7 +93,7 @@ def previously_solved_years(path):
                 if blocks[i + 1][0][0:3] == "Com":
                     stars = int(
                         re.match(
-                            r"Completion: \d+% \((\d+) / 50 stars\)", blocks[i + 1][0]
+                            r"Completion: \d+% \((\d+) / \d\d stars\)", blocks[i + 1][0]
                         )[1]
                     )
                     years[blocks[i][0][3:]] = {
