@@ -50,3 +50,5 @@ their solutions which are then compared to `resources/$year/solutions/day$day.tx
 ______________________________________________________________________
 
 2017 - ∞ [skazhy](https://karlis.me)
+
+Ten years of December morning coffee puzzles. Thanks, Topaz!
