@@ -14,10 +14,8 @@
    [3 4 5 6 1 2] ; g
    [2 3 4 5 6 1] ; b
    [1 2 3 4 5 6]]) ; v
-                   ;
-(def col-idx {\r 0 \o 1 \y 2 \g 3 \b 4 \v 5})
 
-(def example-input "obbvb")
+(def col-idx {\r 0 \o 1 \y 2 \g 3 \b 4 \v 5})
 
 (defn puzzle1 [input]
   (last 
@@ -27,8 +25,6 @@
            input)))
 
 ;;; Part 2
-
-(def example-2 "rybryb")
 
 (defn color-counts [input]
   (loop [counts (reduce (fn [acc i] (update acc i (fnil inc 0))) {} input)
