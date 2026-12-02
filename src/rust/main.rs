@@ -10,6 +10,7 @@ mod year2019;
 mod year2021;
 mod year2022;
 mod year2023;
+mod year2026;
 
 use std::env;
 use std::fs;
@@ -37,6 +38,7 @@ fn main() -> std::io::Result<()> {
         ("2023", "4") => year2023::day4::run,
         ("2023", "6") => year2023::day6::run,
         ("2023", "8") => year2023::day8::run,
+        ("2026", "2") => year2026::day2::run,
         _ => panic!("No source for {}/{}", year, day),
     };
     puzzle(input.trim());
