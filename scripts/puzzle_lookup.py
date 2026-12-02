@@ -11,6 +11,7 @@ languages = {
     "idris": "Idris",
     "scheme": "Scheme",
     "rust": "Rust",
+    "typescript": "TypeScript",
 }
 
 PUZZLE_RE = r"src/([a-z]+)/[year]*(\d+)/(?:d|D)ay(\d+)"

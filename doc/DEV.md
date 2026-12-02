@@ -44,6 +44,11 @@ All puzzles are compiled into a single binary, puzzle's day and year is passed a
 
 Puzzles are implemented with [Chicken Scheme](https://wiki.call-cc.org) & run in the interpreted mode.
 
+### TypeScript
+
+Puzzles are being run via [bun](https://bun.sh/).
+
+
 ## Adding a new language support
 
 `aoc.sh` expects these methods to exist when dealing with puzzle code:

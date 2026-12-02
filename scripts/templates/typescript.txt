@@ -1,0 +1,8 @@
+// Advent of Code $YEAR, day $DAY: $TITLE
+// $PUZZLE_URL
+
+import { readInput } from \"../advent\"
+
+const input = await readInput($YEAR, $DAY);
+console.log(input);
+# vim: set ft=typescript :

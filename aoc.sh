@@ -35,6 +35,10 @@ do
       source ./scripts/env/python.sh
       shift
       ;;
+    ts)
+      source ./scripts/env/typescript.sh
+      shift
+      ;;
     rs)
       source ./scripts/env/rust.sh
       shift

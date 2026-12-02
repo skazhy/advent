@@ -8,5 +8,4 @@ CREATE TABLE IF NOT EXISTS aoc$YEAR"_"$DAY (
 \copy aoc$YEAR"_"$DAY FROM './$INPUT_FILE';
 
 SELECT * FROM aoc$YEAR"_"$DAY LIMIT 1;
-
 ;;; vim: set ft=sql :
