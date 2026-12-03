@@ -1,6 +1,11 @@
 (ns advent.2026.test-day3
   (:require [advent.2026.day3 :as d]
+            [advent.helpers :as h]
             [clojure.test :refer [deftest is testing]]))
+
+(def ^:private puzzle-input (h/slurp-input 2026 3 h/slurp-lines))
+
+(def ^:private solutions (h/slurp-solutions 2026 3))
 
 (def example1
   ["#...#"
@@ -29,7 +34,7 @@
     (is (= 2 (d/puzzle1 example1-2))))
 
   (testing "Puzzle input"
-    (is (= 390 (d/puzzle1 d/puzzle-input)))))
+    (is (= (first solutions) (d/puzzle1 puzzle-input)))))
 
 (def example2
   ["#..#..#"
@@ -55,4 +60,4 @@
     (is (= 196 (d/puzzle2 example2-1))))
 
   (testing "Puzzle input"
-    (is (= 2408 (d/puzzle2 d/puzzle-input)))))
+    (is (= (last solutions) (d/puzzle2 puzzle-input)))))

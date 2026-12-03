@@ -1,8 +1,5 @@
 (ns advent.2026.day3
-  "Advent of Code 2026, day 3: Foggy Forest"
-  (:require [advent.helpers :as h]))
-
-(def puzzle-input (h/slurp-resource "2026/day3.txt" h/slurp-lines))
+  "Advent of Code 2026, day 3: Foggy Forest")
 
 (defn tree? [grid [ x y]]
   (= \# (get-in grid [y x])))

@@ -53,6 +53,12 @@
 (defn slurp-int [path]
   (Integer/parseInt (first (slurp-lines path))))
 
+(defn slurp-input [year day mapper]
+  (slurp-resource (str year "/day" day ".txt") mapper))
+
+(defn slurp-solutions [year day]
+  (slurp-resource (str year "/solutions/day" day ".txt") slurp-int-lines))
+
 (defn parse-int-matrix [lines]
   (map (fn [line]
          (map #(Integer/parseInt %) (split (trim line) #"[\s|\t]+")))

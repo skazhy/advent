@@ -1,8 +1,5 @@
 (ns advent.2026.day2
-  "Advent of Code 2026, day 2: Fulminating Farmland"
-  (:require [advent.helpers :as h]))
-
-(def puzzle-input (h/slurp-resource "2026/day2.txt" h/slurp-line))
+  "Advent of Code 2026, day 2: Fulminating Farmland")
 
 ;;; Part 1
 
