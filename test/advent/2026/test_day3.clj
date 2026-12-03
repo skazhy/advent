@@ -3,9 +3,9 @@
             [advent.helpers :as h]
             [clojure.test :refer [deftest is testing]]))
 
-(def ^:private puzzle-input (h/slurp-input 2026 3 h/slurp-lines))
+(def ^:private puzzle-input (h/slurp-input h/slurp-lines))
 
-(def ^:private solutions (h/slurp-solutions 2026 3))
+(def ^:private solutions (h/slurp-solutions))
 
 (def example1
   ["#...#"

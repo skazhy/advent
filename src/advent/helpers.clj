@@ -53,11 +53,19 @@
 (defn slurp-int [path]
   (Integer/parseInt (first (slurp-lines path))))
 
-(defn slurp-input [year day mapper]
-  (slurp-resource (str year "/day" day ".txt") mapper))
+(defmacro slurp-input [mapper]
+  (let [ns-str (str (ns-name *ns*))
+        [_ year day] (clojure.string/split ns-str #"\.")
+        day (clojure.string/replace day #"[a-z-]+" "")]
+    `(do
+       (slurp-resource (str ~year "/day" ~day ".txt") ~mapper))))
 
-(defn slurp-solutions [year day]
-  (slurp-resource (str year "/solutions/day" day ".txt") slurp-int-lines))
+(defmacro slurp-solutions []
+  (let [ns-str (str (ns-name *ns*))
+        [_ year day] (clojure.string/split ns-str #"\.")
+        day (clojure.string/replace day #"[a-z-]+" "")]
+    `(do
+       (slurp-resource (str ~year "/solutions/day" ~day ".txt") ~slurp-int-lines))))
 
 (defn parse-int-matrix [lines]
   (map (fn [line]
