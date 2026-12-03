@@ -39,6 +39,7 @@ fn main() -> std::io::Result<()> {
         ("2023", "6") => year2023::day6::run,
         ("2023", "8") => year2023::day8::run,
         ("2026", "2") => year2026::day2::run,
+        ("2026", "3") => year2026::day3::run,
         _ => panic!("No source for {}/{}", year, day),
     };
     puzzle(input.trim());
