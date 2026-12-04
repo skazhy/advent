@@ -121,7 +121,7 @@ def year_puzzle_tags(year):
         capture_output=True,
         text=True,
     ).stdout.split("\n")[:-1]:
-        (f, line, _, tags) = s.split(":")
+        f, line, _, tags = s.split(":")
         if int(line) < 5:
             ret[f] = [
                 x.strip().replace('"', "").replace(")", "") for x in tags.split(",")

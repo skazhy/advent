@@ -1,2 +1,2 @@
-black==24.3.0
+black==26.10.1
 mdformat==0.7.16
