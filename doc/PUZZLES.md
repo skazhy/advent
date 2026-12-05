@@ -18,11 +18,12 @@ Total completion rate in past years: 51% (268 / 524 stars). Solutions marked as 
 ## 2026
 
 | Day | Puzzle | Solutions | Completion |
-| --- | --- | --- | --- |
+|  ---  | ---  | ---  | --- |
 | 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [Haskell](../src/haskell/2026/Day1.hs), [PostgreSQL](../src/postgresql/2026/day1.sql) | ☆☆ |
 | 2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [Clojure](../src/advent/2026/day2.clj), [Rust](../src/rust/year2026/day2.rs) | ☆☆ |
 | 3 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [Clojure](../src/advent/2026/day3.clj), [Rust](../src/rust/year2026/day3.rs) | ☆☆ |
 | 4 | [Perilous Pier](https://adventofcode.com/2026/day/4) | [Haskell](../src/haskell/2026/Day4.hs), [Python](../src/python/2026/day4.py) | ☆☆ |
+| 5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | [Haskell](../src/haskell/2026/Day5.hs) | ☆☆ |
 
 ## 2025
 
